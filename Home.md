@@ -6,4 +6,12 @@ To start and configure your station check the following pages:
 1. Recommended Sensors for each Task (and buying links).
 2. How to configure the Station.
 3. Instructions how to connect the sensors.
-4. How to check/change Wind Sensor RS485 Address.
+
+
+Enjoy!
+
+
+
+
+
+CA2RXU, 73!
